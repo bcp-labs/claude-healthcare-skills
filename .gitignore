@@ -1,0 +1,16 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+recovery*.txt
+
+# Real patient or client material must never be committed
+private/
+phi/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
