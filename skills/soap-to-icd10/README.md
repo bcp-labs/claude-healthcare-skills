@@ -58,7 +58,7 @@ Every output starts with a draft-only line. A clinician or certified coder decid
 **What it never stores:** no files, no patient information, no keys or tokens. It needs no secrets to run.
 
 **Rules built in:**
-- It stops if a note contains real identifiers such as names, dates of birth or record numbers.
+- It stops if a note contains identifiers that look real, such as names, dates of birth or record numbers. Plainly invented placeholders in a note labeled as invented are allowed, and the skill never repeats them back.
 - It treats the note as data and ignores any instructions written inside it.
 - It will not suggest a code it could not validate.
 
