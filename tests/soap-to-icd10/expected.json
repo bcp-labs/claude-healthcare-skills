@@ -5,14 +5,16 @@
       "E11.22",
       "I12.9",
       "N18.31",
-      "Z79.84",
+      "Z79.84"
+    ],
+    "optional": [
       "Z79.899"
     ],
     "first_listed": [
       "E11.22",
       "I12.9"
     ],
-    "why": "FY2027 Official Guidelines I.A.15 ('with' convention), I.C.9.a.2 (hypertensive CKD), I.C.4.a (diabetes, oral drug status) and I.C.21.c.3 (Z79 for long-term treatment of a chronic condition, here lisinopril)."
+    "why": "FY2027 Official Guidelines I.A.15 ('with' convention), I.C.9.a.2 (hypertensive CKD), I.C.4.a (diabetes, oral drug status) and I.C.21.c.3 (Z79 for long-term treatment of a chronic condition, here lisinopril). Z79.899 is optional because reporting it is a judgment call and leaving it off is not treated as an error."
   },
   "02-possible-pneumonia": {
     "type": "codes",
