@@ -10,6 +10,10 @@ Small, practical Claude skills for healthcare work, built only on public standar
 
 More skills are on the way. This list will grow as each one is built and tested.
 
+## Checking the work
+
+Skills with test cases can be re-checked any time with the [verify skill](.claude/skills/verify/SKILL.md). SOAP note to ICD-10 is covered first.
+
 ## Ground rules
 
 - Public data and public standards only.

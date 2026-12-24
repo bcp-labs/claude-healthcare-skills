@@ -14,3 +14,7 @@ phi/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Test run outputs
+tests/*/results/
+__pycache__/

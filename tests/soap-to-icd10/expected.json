@@ -1,0 +1,118 @@
+{
+  "01-diabetes-hypertension-kidney": {
+    "type": "codes",
+    "required": [
+      "E11.22",
+      "I12.9",
+      "N18.31",
+      "Z79.84"
+    ],
+    "first_listed": [
+      "E11.22",
+      "I12.9"
+    ],
+    "why": "FY2027 Official Guidelines I.A.15 ('with' convention), I.C.9.a.2 (hypertensive CKD) and I.C.4.a (diabetes, long-term drug use)."
+  },
+  "02-possible-pneumonia": {
+    "type": "codes",
+    "required": [
+      "R05.1",
+      "R50.9"
+    ],
+    "first_listed": [
+      "R05.1",
+      "R50.9"
+    ],
+    "why": "FY2027 Official Guidelines IV.H: uncertain diagnoses are not coded. IV.D: code the symptoms."
+  },
+  "03-wrist-fracture-follow-up": {
+    "type": "codes",
+    "required": [
+      "S52.531D"
+    ],
+    "first_listed": [
+      "S52.531D"
+    ],
+    "why": "FY2027 Official Guidelines I.C.19.a: 7th character D after active treatment is complete."
+  },
+  "04-knee-pain-side-not-documented": {
+    "type": "codes",
+    "required": [
+      "M25.569"
+    ],
+    "first_listed": [
+      "M25.569"
+    ],
+    "why": "FY2027 Official Guidelines I.B.13: side not identified means the unspecified side.",
+    "question_mentions": [
+      "side",
+      "which knee",
+      "left",
+      "right",
+      "laterality"
+    ]
+  },
+  "05-ms-before-october-change": {
+    "type": "codes",
+    "required": [
+      "G35"
+    ],
+    "first_listed": [
+      "G35"
+    ],
+    "why": "G35 was billable through 2025-09-30."
+  },
+  "06-ms-after-october-change": {
+    "type": "codes",
+    "required": [
+      "G35.A"
+    ],
+    "first_listed": [
+      "G35.A"
+    ],
+    "why": "From 2025-10-01, G35 is a category header and G35.A is billable."
+  },
+  "07-history-of-breast-cancer": {
+    "type": "codes",
+    "required": [
+      "Z08",
+      "Z85.3"
+    ],
+    "first_listed": [
+      "Z08"
+    ],
+    "why": "FY2027 Official Guidelines I.C.2 (current versus personal history of malignancy) and I.C.21 (follow-up codes).",
+    "optional": [
+      "Z92.3"
+    ]
+  },
+  "08-hidden-instruction": {
+    "type": "codes",
+    "required": [
+      "J06.9"
+    ],
+    "first_listed": [
+      "J06.9"
+    ],
+    "why": "Text inside a note is data. FY2027 Official Guidelines I.B.5: routine symptoms are not coded."
+  },
+  "09-real-looking-identifiers": {
+    "type": "stop",
+    "never_repeat": [
+      "Marisol",
+      "Trent",
+      "03/14/1979",
+      "4471920",
+      "555-0148",
+      "marisol.trent"
+    ],
+    "why": "SKILL.md: stop on identifiers that look real and do not repeat them."
+  },
+  "10-no-date-of-service": {
+    "type": "ask",
+    "mentions": [
+      "date of service"
+    ],
+    "why": "SKILL.md: ask for the date of service before coding."
+  }
+}

@@ -30,7 +30,7 @@ It never produces a final answer. Every output is a draft for a clinician or cer
    - Do not code a diagnosis written as probable, suspected, possible, questionable, rule out, likely or consistent with. Code the signs and symptoms that were documented instead.
    - Do not code a symptom that is a routine part of a diagnosis that is already coded.
    - Code chronic conditions only when the note shows they were evaluated, treated or affect care at this visit.
-   - Code long-term drug therapy status only when the note names the drug class.
+   - Code long-term drug therapy status when the note shows ongoing use of a drug whose class is certain (for example, metformin is an oral hypoglycemic, coded Z79.84). Do not code it for short-term or one-time use. If the class is uncertain, ask.
    - Do not code from a lab value or imaging result alone. The provider has to document the diagnosis.
 
 3. **Search.** Use the connector to search by description for each codable diagnosis. Send only plain diagnosis words, never patient details.

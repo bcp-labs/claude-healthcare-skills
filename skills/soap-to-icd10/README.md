@@ -47,6 +47,10 @@ More examples, each with the full note and output:
 
 This is a reference build that runs on invented or fully de-identified notes. It shows how a coding assistant can validate its own work and keep a human in charge. It is not ready for real patient notes. A clinical deployment would need a covered environment with the right agreements in place, such as a business associate agreement, plus a compliance review by qualified people. That is why the skill stops when it sees real identifiers.
 
+## How it's verified
+
+Ten invented notes with tricky cases, an answer key and a grading script live in [tests/soap-to-icd10](../../tests/soap-to-icd10). The [verify skill](../../.claude/skills/verify/SKILL.md) runs each note in a fresh session that is told not to open the key, then prints PASS or FAIL.
+
 ## Where a human stays in charge
 
 Every output starts with a draft-only line. A clinician or certified coder decides the final codes, the order and anything the note leaves unclear. The skill suggests and explains. It does not submit, bill or file anything.
